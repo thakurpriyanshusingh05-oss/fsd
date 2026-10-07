@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Help Desk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Campus Help Desk</h1>
+    <p>Submit and manage campus-related problems or requests</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2 id="form-title">Submit a Request</h2>
+      <form id="request-form">
+        <input type="hidden" id="request-id">
+
+        <label for="studentName">Student Name</label>
+        <input type="text" id="studentName" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+
+        <label for="category">Category</label>
+        <select id="category" required>
+          <option value="">-- Select category --</option>
+          <option>Hostel</option>
+          <option>Library</option>
+          <option>Academics</option>
+          <option>IT / Wi-Fi</option>
+          <option>Transport</option>
+          <option>Canteen</option>
+          <option>Other</option>
+        </select>
+
+        <label for="description">Problem Description</label>
+        <textarea id="description" rows="4" required></textarea>
+
+        <label for="priority">Priority</label>
+        <select id="priority" required>
+          <option value="Low">Low</option>
+          <option value="Medium" selected>Medium</option>
+          <option value="High">High</option>
+        </select>
+
+        <div class="buttons">
+          <button type="submit" id="submit-btn">Submit Request</button>
+          <button type="button" id="cancel-btn" class="secondary hidden">Cancel Edit</button>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <h2>All Requests</h2>
+      <div id="requests-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

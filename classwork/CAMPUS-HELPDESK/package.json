@@ -1,0 +1,13 @@
+{
+  "name": "campus-help-desk",
+  "version": "1.0.0",
+  "description": "Campus Help Desk - Express REST API with JSON file storage",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
