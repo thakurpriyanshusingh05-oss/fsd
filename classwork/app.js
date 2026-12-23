@@ -1,4 +1,4 @@
-// function
+//function
 //synchronus function
 // console.log(" basic java script function known as synchronus javscript");
 // function hello(){
