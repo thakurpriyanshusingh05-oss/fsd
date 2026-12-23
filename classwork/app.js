@@ -1,22 +1,22 @@
 // function
-//synchronus function
-// console.log(" basic java script function known as synchronus javscript");
-// function hello(){
-//     console.log("this js function");
-// }
-//hello();
-//console.log("synchronus javascript");
+//synchronous function
+// console.log(" basic java script function known as synchronous JavaScript");
+// console.log("A");
+// setTimeout(()=>{
+//     console.log("B");
+// },2000)
+// function hello(){console.log("synchronous ");}
+// hello();
+// console.log("C");
+//Asynchronous function
+//Arrow function
 
-
-// Asynchronus javascript
-//arrow function
-//variable: var,let,const
 //syntax : ()={}
 // const hello=()=>{
-//   console.log("async function");
+//     console.log("async function");
 //     setTimeout(()=>{
-//    console.log("A");
-//    },2000)
+//         console.log("A");
+//     },2000)
 // }
 // hello();
 //console.log("B");
