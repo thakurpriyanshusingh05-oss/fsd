@@ -19,7 +19,7 @@
 //     },2000)
 // }
 // hello();
-// console.log("B");
+//console.log("B");
 
 //function as parameter
 // function hello(n1,n2){
