@@ -4,7 +4,7 @@
 // function hello(){
 //     console.log("this js function");
 // }
-// hello();
+//hello();
 // console.log("synchronus javascript");
 
 
