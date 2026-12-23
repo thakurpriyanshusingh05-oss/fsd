@@ -5,7 +5,7 @@
 //     console.log("this js function");
 // }
 //hello();
-// console.log("synchronus javascript");
+//console.log("synchronus javascript");
 
 
 // Asynchronus javascript
