@@ -3,7 +3,7 @@
 // console.log(" basic java script function known as synchronous JavaScript");
 //console. log("A");
 // setTimeout(()=>{
-// console.log("B") ;
+//  console.log("B") ;
 // },  2000)
 //function  hello() {console.log  ("synchronous ");    } // hello();
 // console.log  ("C")  ;
