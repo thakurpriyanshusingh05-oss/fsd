@@ -27,7 +27,7 @@
 //}
 //let a=10;
 // let b=20;
-// hello(a,b);
+//hello(a,b);
 
 // const app=()=>{
 //     console.log(arguments);
