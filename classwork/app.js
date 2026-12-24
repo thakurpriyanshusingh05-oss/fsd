@@ -25,7 +25,6 @@
 //function hello(n1,n2){
 // console.log( n1+n2);
 //console.log(arguments);
-
 //}
 //let a=10;
 // let b=20;
