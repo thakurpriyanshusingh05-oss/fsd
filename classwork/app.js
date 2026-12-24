@@ -8,7 +8,7 @@
 //function  hello() {console.log  ("synchronous ");    } // hello();
 // console.log  ("C")  ;
 //Asynchronous function
-//Arrow  function
+// Arrow  function
 
 //syntax  : ()={}
 // const hello=()=>{
