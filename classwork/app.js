@@ -1,7 +1,7 @@
 // function
 //synchronous function
 // console.log(" basic java script function known as synchronous JavaScript");
-// console.log("A");
+// console. log("A");
 // setTimeout(()=>{
 // console.log("B") ;
 //},2000)
