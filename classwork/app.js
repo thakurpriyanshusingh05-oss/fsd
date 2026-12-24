@@ -7,7 +7,7 @@
 //},2000)
 //function  hello() {console.log  ("synchronous ");    } // hello();
 // console.log  ("C")  ;
-//Asynchronous function
+// Asynchronous function
 // Arrow  function
 
 //syntax  : ()={}
