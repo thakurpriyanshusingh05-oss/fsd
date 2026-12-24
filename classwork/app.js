@@ -16,7 +16,7 @@
 //   console.log("async function");
 //   setTimeout(()=>{
 //        console.log("A");
-//      },2000)
+//     },2000)
 // }
 // hello();
 //console.log("B");
