@@ -5,7 +5,7 @@
 // setTimeout(()=> {
 // console.log("B") ;
 //},2000)
-// function hello()  {console.log ("synchronous "); }
+// function hello() {console.log ("synchronous "); }
 // hello();
 // console.log ("C")  ;
 //Asynchronous function
