@@ -13,7 +13,7 @@
 
 //syntax : ()={}
 // const hello=()=>{
-//    console.log("async function");
+//   console.log("async function");
 //   setTimeout(()=>{
 //        console.log("A");
 //      },2000)
