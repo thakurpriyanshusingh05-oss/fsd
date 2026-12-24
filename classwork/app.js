@@ -10,7 +10,7 @@
 //Asynchronous function
 //Arrow  function
 
-//syntax  :()={}
+//syntax  : ()={}
 // const hello=()=>{
 // console.log ("async function");
 //   setTimeout(()=>{
