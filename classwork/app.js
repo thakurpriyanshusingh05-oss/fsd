@@ -11,7 +11,7 @@
 // Arrow  function
 
 // syntax  : () = {}
-// const hello= ()=>{
+// const hello = ()=>{
 // console. log  ("async function");
 //   setTimeout(()=>{
 //     console.log("A");
